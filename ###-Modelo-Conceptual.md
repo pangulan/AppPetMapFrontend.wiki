@@ -1,2 +1,0 @@
-- [Enunciado del proyecto](URL_AQUI)
-- [Modelo Conceptual](URL_AQUI)
