@@ -16,7 +16,7 @@
 
 
 
-||## Requerimientos No Funcionales RNF||
+|| Requerimientos No Funcionales RNF||
 |--------|------------|----------|
 | Código| Descripción | Categoria |
 |RNF1| La aplicación debe responder a las consultas de búsqueda/filtro en un tiempo menor a 3 segundos.| Rendimiento |
