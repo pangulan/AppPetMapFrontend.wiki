@@ -1,6 +1,6 @@
 ||Requerimientos Funcionales RF||
 |--------|------------|----------|
-|### Código| ### Descripción | ### Prioridad |
+| Código| Descripción | Prioridad |
 |RF01|	El sistema debe permitir registrar un usuario nuevo con nombre, correo y contraseña.| Alta |
 |RF02|	El sistema debe permitir a un usuario iniciar sesión con correo y contraseña.| Alta |
 |RF03|El sistema debe permitir a un usuario registrado publicar un reporte de mascota perdida, incluyendo foto, especie, descripción y última ubicación vista.| Alta |
@@ -11,13 +11,14 @@
 |RF08|	El sistema debe permitir al usuario que publicó un reporte marcarlo como resuelto una vez la mascota es recuperada.| Media |
 |RF09|	El sistema debe permitir editar o eliminar un reporte propio mientras esté activo.| Media |
 |RF10|	El sistema debe permitir cerrar sesión desde la aplicación.| Alta |
-|--------|--------|--------|
+
+
 
 
 
 ||## Requerimientos No Funcionales RNF||
 |--------|------------|----------|
-|### Código| ### Descripción | ### Categoria |
+| Código| Descripción | Categoria |
 |RNF1| La aplicación debe responder a las consultas de búsqueda/filtro en un tiempo menor a 3 segundos.| Rendimiento |
 |RNF2| La aplicación debe responder a las consultas de búsqueda/filtro en un tiempo menor a 3 segundos.| Seguridad |
 |RNF3|	La comunicación entre la app y el backend debe realizarse mediante HTTPS.| Seguridad |
