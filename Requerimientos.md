@@ -1,7 +1,6 @@
-|Requerimientos Funcionales RF|||
+||Requerimientos Funcionales RF||
 |--------|------------|----------|
-|Código| Descripción | Prioridad |
-|-------|------------|-----------|
+### |Código| Descripción | Prioridad |
 |RF1|	El sistema debe permitir registrar un usuario nuevo con nombre, correo y contraseña.| Alta |
 |RF2|	El sistema debe permitir a un usuario iniciar sesión con correo y contraseña.| Alta |
 |RF3|El sistema debe permitir a un usuario registrado publicar un reporte de mascota perdida, incluyendo foto, especie, descripción y última ubicación vista.| Alta |
@@ -14,3 +13,17 @@
 |RF10|	El sistema debe permitir cerrar sesión desde la aplicación.| Alta |
 
 
+
+
+||## Requerimientos No Funcionales RNF||
+|--------|------------|----------|
+### |Código| Descripción | Categoria |
+|RNF1| La aplicación debe responder a las consultas de búsqueda/filtro en un tiempo menor a 3 segundos.| Rendimiento |
+|| La aplicación debe responder a las consultas de búsqueda/filtro en un tiempo menor a 3 segundos.| Seguridad |
+||	La comunicación entre la app y el backend debe realizarse mediante HTTPS.| Seguridad |
+||La aplicación debe ser compatible con dispositivos Android 8.0 en adelante.| Compatibilidad|
+||El backend debe exponer una API REST documentada| Mantenibilidad |
+|| La interfaz debe ser intuitiva, permitiendo publicar un reporte en máximo 3 pasos.| Usabilidad |
+||El sistema debe soportar al menos 50 usuarios concurrentes en pruebas de carga.| Escalabilidad |
+||El código debe seguir el flujo de trabajo Git Flow y estar documentado en GitHub.| Mantenibilidad|
+|| Las imágenes subidas por los usuarios deben comprimirse antes de almacenarse, para optimizar el uso de almacenamiento.| Rendimiento|
