@@ -1,5 +1,5 @@
-|Requerimientos Funcionales RF|
-|------------------------------|
+|Requerimientos Funcionales RF|||
+|--------|------------|----------|
 |Código| Descripción | Prioridad |
 |-------|------------|-----------|
 |RF1|	El sistema debe permitir registrar un usuario nuevo con nombre, correo y contraseña.| Alta |
