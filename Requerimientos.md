@@ -1,16 +1,21 @@
 ||Requerimientos Funcionales RF||
 |--------|------------|----------|
 | Código| Descripción | Prioridad |
-|RF01|	El sistema debe permitir registrar un usuario nuevo con nombre, correo y contraseña.| Alta |
-|RF02|	El sistema debe permitir a un usuario iniciar sesión con correo y contraseña.| Alta |
-|RF03|El sistema debe permitir a un usuario registrado publicar un reporte de mascota perdida, incluyendo foto, especie, descripción y última ubicación vista.| Alta |
-|RF04|El sistema debe permitir a un usuario registrado publicar un reporte de mascota encontrada, incluyendo foto, especie, descripción y ubicación actual.| Alta |
-|RF05|	El sistema debe mostrar los reportes publicados en un mapa según su ubicación geográfica.| Alta |
-|RF06|	El sistema debe permitir filtrar los reportes por especie, tipo (perdido/encontrado) y zona geográfica.| Media |
-|RF07|	El sistema debe permitir consultar el detalle de un reporte, incluyendo los datos de contacto del usuario que lo publicó.| Alta |
-|RF08|	El sistema debe permitir al usuario que publicó un reporte marcarlo como resuelto una vez la mascota es recuperada.| Media |
-|RF09|	El sistema debe permitir editar o eliminar un reporte propio mientras esté activo.| Media |
-|RF10|	El sistema debe permitir cerrar sesión desde la aplicación.| Alta |
+|RF01|	El sistema debe permitir a los usuarios registrarse e iniciar sesión mediante autenticación JWT, asignando por defecto el rol de "publicador".| Alta |
+|RF02|	El sistema debe permitir a los usuarios editar su perfil (nombre, foto, teléfono de contacto).| Alta |
+|RF03|El sistema debe distinguir entre dos roles: publicador (usuario común) y administrador, restringiendo las funciones de moderación exclusivamente al rol administrador.| Alta |
+|RF04|El sistema debe permitir a un publicador crear una publicación de mascota perdida o encontrada (foto, descripción, especie, ubicación, fecha), quedando en estado "pendiente de revisión".| Alta |
+|RF05|	El sistema debe permitir al publicador editar o eliminar sus propias publicaciones.| Alta |
+|RF06|	El sistema debe permitir marcar una publicación como "resuelta" cuando la mascota es recuperada.| Media |
+|RF07|	El sistema debe permitir al administrador visualizar el listado de publicaciones pendientes de revisión.| Alta |
+|RF08|	El sistema debe permitir al administrador aprobar una publicación, haciéndola visible públicamente.| Media |
+|RF09|	El sistema debe permitir al administrador rechazar una publicación, indicando un motivo.| Media |
+|RF10|	El sistema debe permitir al administrador eliminar o dar de baja una publicación ya publicada.| Alta |
+|RF11|	El sistema debe mostrar en un mapa únicamente las publicaciones aprobadas, según la ubicación del usuario.| Alta |
+|RF12|	El sistema debe permitir filtrar publicaciones por especie, fecha y zona geográfica.| Alta |
+|RF13|	El sistema debe notificar al publicador cuando su publicación sea aprobada o rechazada.| Alta |
+|RF14|	El sistema debe notificar a los usuarios cercanos cuando se apruebe una nueva publicación en su zona.| Alta |
+|RF15|	El sistema debe permitir comentar en una publicación y contactar directamente al autor (teléfono/WhatsApp).| Alta |
 
 
 
@@ -19,12 +24,12 @@
 || Requerimientos No Funcionales RNF||
 |--------|------------|----------|
 | Código| Descripción | Categoria |
-|RNF1| La aplicación debe responder a las consultas de búsqueda/filtro en un tiempo menor a 3 segundos.| Rendimiento |
-|RNF2| La aplicación debe responder a las consultas de búsqueda/filtro en un tiempo menor a 3 segundos.| Seguridad |
-|RNF3|	La comunicación entre la app y el backend debe realizarse mediante HTTPS.| Seguridad |
-|RNF04|La aplicación debe ser compatible con dispositivos Android 8.0 en adelante.| Compatibilidad|
-|RNF05|El backend debe exponer una API REST documentada| Mantenibilidad |
-|RNF06| La interfaz debe ser intuitiva, permitiendo publicar un reporte en máximo 3 pasos.| Usabilidad |
-|RNF07|El sistema debe soportar al menos 50 usuarios concurrentes en pruebas de carga.| Escalabilidad |
-|RNF08|El código debe seguir el flujo de trabajo Git Flow y estar documentado en GitHub.| Mantenibilidad|
-|RNF09| Las imágenes subidas por los usuarios deben comprimirse antes de almacenarse, para optimizar el uso de almacenamiento.| Rendimiento|
+|RNF1| La interfaz debe ser intuitiva, permitiendo a un usuario nuevo crear una publicación en menos de 3 pasos.| Usabilidad|
+|RNF2| El sistema debe cargar las publicaciones cercanas en un tiempo menor a 3 segundos bajo condiciones normales de red.| Rendimiento|
+|RNF3| Las contraseñas de los usuarios deben almacenarse cifradas (hash) y nunca en texto plano.| Seguridad |
+|RNF04|El acceso a funciones de creación, edición y eliminación de publicaciones debe estar restringido a usuarios autenticados, y las funciones de moderación exclusivamente al rol administrador.| Seguridad/Autorización|
+|RNF05| El backend debe estar desplegado y accesible de forma continua durante el periodo de evaluación del proyecto.| Disponibilidad|
+|RNF06| La aplicación móvil debe funcionar correctamente en dispositivos Android (mínimo versión definida por el equipo).| Compatibilidad|
+|RNF07| La arquitectura del backend (Quarkus + PostgreSQL) debe permitir agregar nuevas funcionalidades sin afectar los módulos existentes.| Escalabilidad|
+|RNF08|El código debe seguir una arquitectura organizada (capas de controlador, servicio y repositorio) y estar documentado con comentarios claros.| Mantenibilidad|
+|RNF09| El backend debe poder ejecutarse en un contenedor Docker para facilitar su despliegue en distintos entornos.| Portabilidad|
