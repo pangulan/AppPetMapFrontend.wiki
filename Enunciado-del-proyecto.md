@@ -14,7 +14,7 @@ El proyecto se desarrollará utilizando Flutter para el frontend móvil y Quarku
 * Edición de perfil (nombre, foto, teléfono de contacto)
 * Distinción entre rol publicador y rol administrador
 
-###**2. Publicaciones de mascotas**
+### **2. Publicaciones de mascotas**
 
 * Crear publicación de mascota perdida o encontrada (foto, descripción, especie, ubicación, fecha), quedando en estado "pendiente de revisión"
 * Editar o eliminar publicaciones propias
