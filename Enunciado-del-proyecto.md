@@ -27,7 +27,7 @@ El proyecto se desarrollará utilizando Flutter para el frontend móvil y Quarku
 * El administrador rechaza una publicación indicando un motivo
 * El administrador puede eliminar o dar de baja una publicación ya publicada
 
-## **4. Búsqueda y geolocalización**
+### **4. Búsqueda y geolocalización**
 
 * Visualización en mapa de las publicaciones aprobadas, según cercanía al usuario
 * Filtros de búsqueda por especie, fecha y zona geográfica
@@ -37,7 +37,7 @@ El proyecto se desarrollará utilizando Flutter para el frontend móvil y Quarku
 * Notificación al publicador cuando su publicación es aprobada o rechazada
 * Notificación a usuarios cercanos cuando se aprueba una nueva publicación en su zona
 
-## **6. Interacción entre usuarios**
+### **6. Interacción entre usuarios**
 
 * Comentarios en las publicaciones para aportar información
 * Contacto directo con el autor de una publicación (teléfono/WhatsApp o medio similar)
