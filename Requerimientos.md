@@ -24,9 +24,9 @@
 || Requerimientos No Funcionales RNF||
 |--------|------------|----------|
 | Código| Descripción | Categoria |
-|RNF1| La interfaz debe ser intuitiva, permitiendo a un usuario nuevo crear una publicación en menos de 3 pasos.| Usabilidad|
-|RNF2| El sistema debe cargar las publicaciones cercanas en un tiempo menor a 3 segundos bajo condiciones normales de red.| Rendimiento|
-|RNF3| Las contraseñas de los usuarios deben almacenarse cifradas (hash) y nunca en texto plano.| Seguridad |
+|RNF01| La interfaz debe ser intuitiva, permitiendo a un usuario nuevo crear una publicación en menos de 3 pasos.| Usabilidad|
+|RNF02| El sistema debe cargar las publicaciones cercanas en un tiempo menor a 3 segundos bajo condiciones normales de red.| Rendimiento|
+|RNF03| Las contraseñas de los usuarios deben almacenarse cifradas (hash) y nunca en texto plano.| Seguridad |
 |RNF04|El acceso a funciones de creación, edición y eliminación de publicaciones debe estar restringido a usuarios autenticados, y las funciones de moderación exclusivamente al rol administrador.| Seguridad/Autorización|
 |RNF05| El backend debe estar desplegado y accesible de forma continua durante el periodo de evaluación del proyecto.| Disponibilidad|
 |RNF06| La aplicación móvil debe funcionar correctamente en dispositivos Android (mínimo versión definida por el equipo).| Compatibilidad|
