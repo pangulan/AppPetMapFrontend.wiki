@@ -3,7 +3,7 @@
 
 | Código | Descripción | Rol | Usuario Funcional | Prioridad |
 |---|---|---|---|---|
-| RF01 | El sistema debe permitir a los usuarios registrarse e iniciar sesión mediante autenticación JWT, asignando por defecto el rol de "publicador". | Publicador | Persona que desea usar la aplicación | Alta |
+| RF01 | El sistema debe permitir a los usuarios registrarse e iniciar sesión | Publicador | Persona que desea usar la aplicación | Alta |
 | RF02 | El sistema debe permitir a los usuarios editar su perfil (nombre, foto, teléfono de contacto). | Publicador | Usuario registrado que actualiza sus datos de contacto | Alta |
 | RF03 | El sistema debe distinguir entre dos roles: publicador (usuario común) y administrador, restringiendo las funciones de moderación exclusivamente al rol administrador. | Publicador / Administrador | Sistema de control de acceso | Alta |
 | RF04a | El sistema debe permitir a un publicador crear una publicación de mascota perdida, indicando especie, descripción física, foto (si dispone de una), última ubicación conocida y fecha en que se perdió. Queda en estado "pendiente de revisión". | Publicador | Dueño que perdió su mascota (buscador) | Alta |
