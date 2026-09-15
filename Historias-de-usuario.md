@@ -14,4 +14,5 @@
 | [HU012](HU012) | Notificación de estado de publicación | M | Alta | Paula Angulo |
 | [HU013](HU013) | Notificación de publicaciones cercanas | M | Alta | Erika Quitiano|
 | [HU014](HU014) | Comentar y contactar al autor | M | Alta | Paula Angulo |
-| [HU015](HU015) | Registro e inicio de sesión | M | Alta | Erika Quitiano |
+| [HU015](HU015) | Registro | M | Alta | Erika Quitiano |
+| [HU016](HU016) | Inicio de sesión | M | Alta | Erika Quitiano |
