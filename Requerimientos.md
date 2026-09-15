@@ -20,7 +20,7 @@
 | RF12 | El sistema debe permitir filtrar publicaciones por especie, fecha, zona geográfica y tipo (perdida/encontrada). | Publicador | Cualquier usuario autenticado que busca información específica | Alta |
 | RF13 | El sistema debe notificar al publicador cuando su publicación sea aprobada o rechazada. | Publicador | Autor de la publicación en revisión | Alta |
 | RF14 | El sistema debe notificar a los usuarios cercanos cuando se apruebe una nueva publicación en su zona. | Publicador | Usuarios ubicados en la misma zona de la publicación aprobada | Alta |
-
+| RF15 |El sistema debe permitir a los usuarios comentar en una publicación y contactar directamente al autor (teléfono/WhatsApp) | Alta |
 
 
 
