@@ -14,13 +14,13 @@
       <td><a href="HU003">HU003</a></td>
       <td>Crear publicación de mascota</td>
       <td>8</td>
-      <td>Erika Quitiano</td>
+      <td>Paula Angulo</td>
     </tr>
     <tr>
       <td><a href="HU004">HU004</a></td>
       <td>Editar/eliminar publicación propia</td>
       <td>3</td>
-      <td>Paula Angulo</td>
+      <td>Erika Quitiano</td>
     </tr>
     <tr>
       <td><a href="HU015">HU015</a></td>
