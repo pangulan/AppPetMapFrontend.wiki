@@ -4,8 +4,8 @@
 
 | Código | HU | PHU* | Sprint 1 | Sprint 2 | Sprint 3 | Responsable |
 |---|---|---|---|---|---|---|
-| [HU003](HU003) | Crear publicación de mascota | 8 | X | | | Erika Quitiano |
-| [HU004](HU004) | Editar/eliminar publicación propia | 3 | X | | | Paula Angulo |
+| [HU003](HU003) | Crear publicación de mascota | 8 | X | | | Paula Angulo |
+| [HU004](HU004) | Editar/eliminar publicación propia | 3 | X | | | Erika Quitiano |
 | [HU015](HU015) | Registro e inicio de sesión | 5 | X | | | Erika Quitiano / Paula Angulo |
 | [HU001](HU001) | Editar perfil | 3 | | X | | Erika Quitiano |
 | [HU002](HU002) | Distinción de roles | 5 | | X | | Paula Angulo |
