@@ -3,20 +3,20 @@
 | [HU001](HU001) | Registro | M | Alta | Erika Quitiano |
 | [HU002](HU002) | Inicio de sesión | M | Alta | Erika Quitiano |
 | [HU003](HU003) | Editar perfil | S | Alta |  Paula Angulo |
-| [HU004](HU004) | Distinción de roles | M | Alta | Erika Quitiano|
-| [HU005](HU005) | Crear publicación de mascota perdida | L | Alta |Paula Angulo |
-| [HU006](HU006) | Crear publicación de mascota encontrada | L | Alta |Erika Quitiano |
-| [HU007](HU007) | Editar publicación propia | S | Alta | Paula Angulo |
-| [HU008](HU008) | Eliminar publicación propia | S | Alta | Erika Quitiano |
-| [HU009](HU009) | Marcar publicación como resuelta | S | Media | Paula Angulo |
-| [HU010](HU010) | Marcar como cerrada | S | Media | Erika Quitiano |
-| [HU011](HU011) | Listado de publicaciones pendientes | M | Alta | Paula Angulo |
-| [HU012](HU012) | Aprobar publicación | S | Media | Erika Quitiano |
-| [HU013](HU013) | Rechazar publicación | S | Media | Paula Angulo |
-| [HU014](HU014) | Eliminar publicación activa (admin) | S | Alta | Erika Quitiano |
-| [HU015](HU015) | Visualización en mapa | L | Alta |Paula Angulo |
-| [HU016](HU016) | Filtrar publicaciones | M | Alta |Erika Quitiano |
-| [HU017](HU017) | Notificación de estado de publicación | M | Alta | Paula Angulo |
-| [HU018](HU018) | Notificación de publicaciones cercanas | M | Alta | Erika Quitiano|
-| [HU019](HU019) | Comentar y contactar al autor | M | Alta | Paula Angulo |
+| [HU004](HU004) | Gestión de roles | M | Alta | Erika Quitiano|
+| [HU005](HU005) | Reportar mascota perdida | L | Alta |Paula Angulo |
+| [HU006](HU006) | Reportar mascota encontrada | L | Alta |Erika Quitiano |
+| [HU007](HU007) | Editar publicación | S | Alta | Paula Angulo |
+| [HU008](HU008) | Eliminar publicación | S | Alta | Erika Quitiano |
+| [HU009](HU009) | Marcar mascota como encontrada | S | Media | Paula Angulo |
+| [HU010](HU010) | Consultar publicaciones pendientes | S | Media | Erika Quitiano |
+| [HU011](HU011) | Aprobar publicación | M | Alta | Paula Angulo |
+| [HU012](HU012) | Rechazar publicación| S | Media | Erika Quitiano |
+| [HU013](HU013) | Retirar publicación | S | Media | Paula Angulo |
+| [HU014](HU014) | Visualizar publicaciones en mapa | S | Alta | Erika Quitiano |
+| [HU015](HU015) | Filtrar publicaciones | L | Alta |Paula Angulo |
+| [HU016](HU016) | Notificación del estado de publicación | M | Alta |Erika Quitiano |
+| [HU017](HU017) | Notificación de mascotas cercanas | M | Alta | Paula Angulo |
+| [HU018](HU018) | Comentar en una publicación | M | Alta | Erika Quitiano|
+| [HU019](HU019) | Contactar al autor | M | Alta | Paula Angulo |
 
