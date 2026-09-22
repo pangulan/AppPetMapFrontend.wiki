@@ -21,7 +21,7 @@
       <td>Iniciar sesión</td>
       <td> Paula Angulo</td>
     </tr>
-  
+   <tr>
       <td><a href="HU005">HU005</a></td>
       <td>Reportar mascota perdida</td>
       <td>5</td>
