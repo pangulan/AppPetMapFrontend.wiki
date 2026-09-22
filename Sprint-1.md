@@ -28,6 +28,12 @@
       <td>5</td>
       <td>Paula Angulo</td>
     </tr>
+  <tr>
+      <td><a href="HU005">HU005</a></td>
+      <td>Reportar mascota perdida</td>
+      <td>5</td>
+      <td>Erika Quitiano</td>
+    </tr>
    <tr>
       <td><a href="HU006">HU006</a></td>
       <td>Reportar mascota encontrada</td>
