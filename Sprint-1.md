@@ -42,9 +42,3 @@
     </tr>
   </tbody>
 </table>
-
-<p><strong>PHU*</strong> (Puntos de Historia de Usuario - Story Point)</p>
-
-## Objetivo del Sprint 1
-
-Dejar funcionando el flujo base de publicaciones y
