@@ -19,16 +19,9 @@
     <tr>
       <td><a href="HU002">HU002</a></td>
       <td>Iniciar sesión</td>
-      <td>3</td>
-      <td>Erika quitiano</td>
+      <td> Paula Angulo</td>
     </tr>
-    <tr>
-      <td><a href="HU003">HU003</a></td>
-      <td>Editar perfil</td>
-      <td>5</td>
-      <td>Paula Angulo</td>
-    </tr>
-  <tr>
+  
       <td><a href="HU005">HU005</a></td>
       <td>Reportar mascota perdida</td>
       <td>5</td>
