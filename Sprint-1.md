@@ -19,6 +19,7 @@
     <tr>
       <td><a href="HU002">HU002</a></td>
       <td>Iniciar sesión</td>
+      <td>5</td>
       <td> Paula Angulo</td>
     </tr>
    <tr>
