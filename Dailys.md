@@ -9,4 +9,4 @@
 | HU | Development | ¿Qué he hecho? | ¿Existe algún bloqueo? | ¿Qué voy a hacer? |
 |---|---|---|---|---|
 | [HU005](HU005) | Erika Quitiano | Se inició la construcción de la estructura del Backend y Frontend. Se comenzó el desarrollo de la funcionalidad para reportar una mascota perdida. | No se presentan bloqueos. | Continuar con el desarrollo de la funcionalidad de reportar mascota perdida y realizar pruebas. |
-| [HU006](HU006) | Erika Quitiano | Se inició la construcción de la estructura del Backend y Frontend. Se comenzó el desarrollo de la funcionalidad para reportar una mascota encontrada. | No se presentan bloqueos. | Continuar con el desarrollo de la funcionalidad de reportar mascota encontrada y realizar pruebas. |
+| [HU006](HU006) | Paula Angulo | Se inició la construcción de la estructura del Backend y Frontend. Se comenzó el desarrollo de la funcionalidad para reportar una mascota encontrada. | No se presentan bloqueos. | Continuar con el desarrollo de la funcionalidad de reportar mascota encontrada y realizar pruebas. |
