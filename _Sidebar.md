@@ -8,8 +8,12 @@
 * [Requerimientos](Requerimientos)
 * [Historias de usuario](Historias-de-usuario)
 * [Backlog](Backlog)
-* [Backlog Sprint 1](Sprint-1)
 
+---
+### Desarrollo
+* [Backlog Sprint 1](Sprint-1)
+* [Backlog](Backlog)
+* [Dailys](Dailys)
 
 ---
 
