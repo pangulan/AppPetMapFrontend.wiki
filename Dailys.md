@@ -10,3 +10,14 @@
 |---|---|---|---|---|
 | [HU005](HU005) | Erika Quitiano | Se inició la construcción de la estructura del Backend y Frontend. Se comenzó el desarrollo de la funcionalidad para reportar una mascota perdida en el front y back, tambien se esta ajustan los mockups de las HU. | Se presento un bloqueo con la conexión del front con el back. | Continuar con el desarrollo de la funcionalidad de reportar mascota perdida y realizar pruebas en el back. |
 | [HU006](HU006) | Paula Angulo | Se inició la construcción de la estructura del Backend y Frontend. Se comenzó el desarrollo de la funcionalidad para reportar una mascota encontrada en el front. | Se presento un bloqueo al momento descargar flutter por la version ya que no fue compatible | Continuar con la descarga de la versión para el desarrollo de la funcionalidad de reportar mascota encontrada y realizar pruebas en el back. |
+
+### Daily 2. Fecha: 23/09/2026 - Hora: 9:55 p. m.
+
+**Invitados:** -
+
+**Asistentes - (Developers) Erika Quitiano / Paula Angulo**
+
+| HU | Development | ¿Qué he hecho? | ¿Existe algún bloqueo? | ¿Qué voy a hacer? |
+|---|---|---|---|---|
+| [HU005](HU005) | Erika Quitiano | Se inició la construcción de la estructura del Backend y Frontend. Se comenzó el desarrollo de la funcionalidad para reportar una mascota perdida en el front y back, tambien se esta ajustan los mockups de las HU. | Se presento un bloqueo con la conexión del front con el back. | Continuar con el desarrollo de la funcionalidad de reportar mascota perdida y realizar pruebas en el back. |
+| [HU006](HU006) | Paula Angulo | Se inició la construcción de la estructura del Backend y Frontend. Se comenzó el desarrollo de la funcionalidad para reportar una mascota encontrada en el front. | Se presento un bloqueo al momento descargar flutter por la version ya que no fue compatible | Continuar con la descarga de la versión para el desarrollo de la funcionalidad de reportar mascota encontrada y realizar pruebas en el back. |
