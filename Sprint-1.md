@@ -20,7 +20,7 @@
       <td><a href="HU002">HU002</a></td>
       <td>Iniciar sesión</td>
       <td>5</td>
-      <td> Paula Angulo</td>
+      <td> Erika Quitiano</td>
     </tr>
    <tr>
       <td><a href="HU005">HU005</a></td>
