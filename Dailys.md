@@ -16,7 +16,6 @@
 **Invitados:** -
 
 **Asistentes - (Developers) Erika Quitiano / Paula Angulo**
-**Asistentes - (Developers) Erika Quitiano / Paula Angulo**
 
 | HU | Development | ¿Qué he hecho? | ¿Existe algún bloqueo? | ¿Qué voy a hacer? |
 |---|---|---|---|---|
