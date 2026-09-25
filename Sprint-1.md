@@ -34,5 +34,17 @@
       <td>5</td>
       <td>Erika Quitiano</td>
     </tr>
+   <tr>
+      <td><a href="HU007">HU007</a></td>
+      <td>Editar publicacion</td>
+      <td>5</td>
+      <td>Paula Angulo</td>
+    </tr>
+  <tr>
+      <td><a href="HU008">HU008</a></td>
+      <td>Eliminar publicacion</td>
+      <td>5</td>
+      <td>Erika Quitiano</td>
+    </tr>
   </tbody>
 </table>
