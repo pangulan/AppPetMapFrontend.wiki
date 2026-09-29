@@ -46,5 +46,11 @@
       <td>5</td>
       <td>Erika Quitiano</td>
     </tr>
+  <tr>
+      <td><a href="HU009">HU009</a></td>
+      <td>Marcar mascota como encontrada</td>
+      <td>5</td>
+      <td>Paula Angulo</td>
+    </tr>
   </tbody>
 </table>
