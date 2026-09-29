@@ -32,3 +32,14 @@
 |---|---|---|---|---|
 | [HU005](HU005), [HU007](HU007) | Paula Angulo | Finalicé el desarrollo en el backend de HU007 (editar publicación propia), implementando el endpoint PUT que permite modificar descripción, foto y ubicación solo mientras la publicación esté en estado PENDIENTE o APROBADA, probado exitosamente con Postman. Adicionalmente, desarrollé HU009 (marcar publicación como resuelta), que permite al autor de una publicación de mascota perdida marcarla como resuelta una vez la recupera, con validación de que solo el autor original pueda hacerlo. |Se presentaron bloqueos al integrar las ramas de HU005 y HU007 con develop (conflictos de merge por cambios simultáneos en los mismos archivos), ya resueltos.  |  Terminar de integrar HU009 a develop mediante Pull Request, y continuar con el desarrollo de las siguientes historias asignadas del backlog.|
 | [HU001](HU001), [HU002](HU002), [HU008](HU008) | Erika Quitiano | Se finalizó el desarrollo en el backend de HU001 (registro) y HU002 (inicio de sesión) con autenticación JWT y cifrado de contraseñas. Adicionalmente, se desarrolló y probó en el backend HU008 (eliminar publicación propia), implementando eliminación lógica (soft delete) con motivo obligatorio y trazabilidad. | Se presentaron bloqueos menores durante la configuración del entorno (instalación de Java, formato de llaves para JWT), ya resueltos. No hay bloqueos actuales. | Continuar con el desarrollo de las siguientes historias del backend (HU003 - editar perfil, HU004 - restricción de roles) y apoyar la integración con el frontend. |
+
+
+### Daily 4. Fecha: 28/09/2026 - Hora: 8:10 p. m.
+**Invitados:** -
+
+**Asistentes - (Developers) Erika Quitiano / Paula Angulo**
+
+| HU | Development | ¿Qué he hecho? | ¿Existe algún bloqueo? | ¿Qué voy a hacer? |
+|---|---|---|---|---|
+| [HU005](HU005), [HU007](HU005), [HU007](HU009) | Paula Angulo | Detecté que los Pull Requests de HU005 y HU007 nunca se habían integrado a `develop`, a pesar de tener el código funcionando y probado desde días anteriores. Resolví los conflictos de merge entre ambas ramas y `develop` (ocasionados por desarrollo en paralelo sobre los mismos archivos de Service y Resource) y logré mergear HU005 correctamente. Continué la integración de HU007, reconstruyendo código que se perdía durante el proceso de merge, dejándolo compilando de forma estable. Además, ya tengo implementada y probada en local la funcionalidad de HU009 (marcar publicación como resuelta). | El Pull Request de HU007 hacia `develop` aún tiene un conflicto de integración en 2 archivos, que estoy resolviendo directamente en GitHub. El código en mi rama local compila y funciona correctamente; el conflicto es de historial de Git, no de lógica. | Finalizar el merge de HU007 e integrar HU009 a `develop`, y comenzar el desarrollo del frontend en Flutter para mis historias (HU005, HU007, HU009). |
+| [HU003](HU003), [HU004 ](HU004)| Erika Quitiano | |  |  |.
