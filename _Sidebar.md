@@ -24,7 +24,7 @@
 ---
 
 ### Retrospectiva
-* [Retrospective Sprint 1](Retrospective-Sprint-1)
+* [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 
 
 ---
