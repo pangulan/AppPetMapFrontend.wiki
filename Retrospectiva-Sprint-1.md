@@ -45,11 +45,11 @@ Construir la base del backend (Quarkus + Neon) y comenzar el frontend (Flutter),
 
 | HU | Descripción | Responsable | Estado |
 |---|---|---|---|
-| HU001 | Registro de usuario | Erika Quitiano | ✅ Completada |
-| HU002 | Inicio de sesión (JWT) | Erika Quitiano | ✅ Completada |
-| HU005 | Crear publicación de mascota perdida | Paula Angulo | ✅ Completada |
-| HU006 | Crear publicación de mascota encontrada | Erika Quitiano | ✅ Completada |
-| HU007 | Editar publicación propia | Paula Angulo | ✅ Completada |
-| HU008 | Eliminar publicación propia | Erika Quitiano | ✅ Completada |
-| HU009 | Marcar publicación como resuelta | Paula Angulo | ✅ Completada |
+| HU001 | Registro de usuario | Erika Quitiano | ✅ Completada en el Backend |
+| HU002 | Inicio de sesión (JWT) | Erika Quitiano | ✅ Completada en el Backend |
+| HU005 | Crear publicación de mascota perdida | Paula Angulo | ✅ Completada en el Backend |
+| HU006 | Crear publicación de mascota encontrada | Erika Quitiano | ✅ Completada en el Backend |
+| HU007 | Editar publicación propia | Paula Angulo | ✅ Completada en el Backend |
+| HU008 | Eliminar publicación propia | Erika Quitiano | ✅ Completada en el Backend |
+| HU009 | Marcar publicación como resuelta | Paula Angulo | ✅ Completada en el Backend |
 | Frontend (configuración de entorno) | Instalación y configuración de Flutter | Erika Quitiano | 🟡 En progreso |
