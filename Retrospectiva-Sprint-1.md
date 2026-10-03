@@ -5,4 +5,3 @@ Revisar y fusionar cada Pull Request a develop máximo 1 día después de comp
 Antes de crear un PR, confirmar explícitamente que "base: develop" esté seleccionado. | Erika Quitiano / Paula Angulo
 Priorizar el avance del frontend en Flutter desde el inicio del Sprint 2, para equilibrar el ritmo con el backend. | Paula Angulo / Erika Quitiano
 Documentar en un README del repositorio los pasos de instalación del entorno (Java, Flutter, Neon) para evitar reinvertir tiempo si se reinstala o si se suma un nuevo integrante. | Erika Quitiano
-
