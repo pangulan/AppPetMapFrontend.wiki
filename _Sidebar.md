@@ -10,14 +10,34 @@
 * [Backlog](Backlog)
 
 ---
+
 ### Desarrollo
-* [Backlog Sprint 1](Sprint-1)
-* [Backlog](Backlog)
-* [Dailys](Dailys)
+* [Backlog Sprint 1](Backlog-Sprint-1)
+* [Backlog Sprint 2](Backlog-Sprint-2)
+* [Backlog Sprint 3](Backlog-Sprint-3)
+
+---
+
+### Formatos
+* [Daily's Sprint 1](Daily's-Sprint-1)
+* [Daily's Sprint 2](Daily's-Sprint-2)
+* [Daily's Sprint 3](Daily's-Sprint-3)
+
+---
+
+### Retrospectiva
+* [Retrospective Sprint 1](Retrospective-Sprint-1)
+* [Retrospective Sprint 2](Retrospective-Sprint-2)
+* [Retrospective Sprint 3](Retrospective-Sprint-3)
+
+---
+
+### Sprint Review
+* [Sprint Review 1](Sprint-Review-1)
+* [Sprint Review 2](Sprint-Review-2)
+* [Sprint Review 3](Sprint-Review-3)
 
 ---
 
 ### Diseño UML de la solución
 * [Diseño UML de la solución](Diseño-UML-de-la-solución)
-
----
