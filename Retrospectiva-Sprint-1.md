@@ -23,6 +23,8 @@ Construir la base del backend (Quarkus + Neon) y comenzar el frontend (Flutter),
 - **Errores recurrentes en configuración de ramas y Pull Requests:** Se presentaron casos donde un PR se fusionó hacia `main` en lugar de `develop` por no verificar el campo "base" antes de confirmar, lo que obligó a sincronizar ambas ramas manualmente después.
 - **Bloqueos de entorno al inicio del sprint:** La instalación de Flutter y la configuración de Java tomaron más tiempo del esperado por incompatibilidades de versión y problemas de permisos en Mac, retrasando el arranque del frontend.
 - **Frontend quedó rezagado respecto al backend:** Para el cierre del sprint, el avance de frontend en Flutter apenas comenzaba (configuración de entorno), mientras que el backend ya tenía 7 historias completas.
+- **Desarrollo paralelo de historias de usuario:** Se trabajó el backend de varias HUs (HU005, HU006, HU007, HU008, HU009) de forma simultánea, dejando el frontend completamente rezagado. El profesor indicó que la metodología correcta es completar una historia de usuario por completo (backend + frontend) antes de iniciar la siguiente.
+- **Orden de los registros Daily:** Los Dailys se venían registrando del más antiguo al más reciente. El profesor indicó que el registro más reciente debe ir primero (arriba).
 
 ## 💡 Lecciones aprendidas
 
@@ -38,6 +40,7 @@ Construir la base del backend (Quarkus + Neon) y comenzar el frontend (Flutter),
 | Antes de crear un PR, confirmar explícitamente que "base: develop" esté seleccionado. | Erika Quitiano / Paula Angulo |
 | Priorizar el avance del frontend en Flutter desde el inicio del Sprint 2, para equilibrar el ritmo con el backend. | Paula Angulo / Erika Quitiano |
 | Documentar en un README del repositorio los pasos de instalación del entorno (Java, Flutter, Neon) para evitar reinvertir tiempo si se reinstala o si se suma un nuevo integrante. | Erika Quitiano |
+| A partir del Sprint 2, cerrar cada historia de usuario completa (back + front) antes de iniciar la siguiente. | Erika Quitiano / Paula Angulo |
 
 ---
 
