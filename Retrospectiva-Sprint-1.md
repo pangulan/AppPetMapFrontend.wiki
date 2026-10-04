@@ -55,4 +55,4 @@ Construir la base del backend (Quarkus + Neon) y comenzar el frontend (Flutter),
 | HU007 | Editar publicación propia | Paula Angulo | ✅ Completada en el Backend |
 | HU008 | Eliminar publicación propia | Erika Quitiano | ✅ Completada en el Backend |
 | HU009 | Marcar publicación como resuelta | Paula Angulo | ✅ Completada en el Backend |
-| Frontend (configuración de entorno) | Instalación y configuración de Flutter | Erika Quitiano | 🟡 En progreso |
+| Frontend (configuración de entorno) | Instalación y configuración de Flutter | Erika Quitiano / Paula Angulo| 🟡 En progreso |
