@@ -13,25 +13,9 @@
 
 ### Desarrollo
 * [Backlog Sprint 1](Sprint-1)
-
-
----
-
-### Formatos
-* [Daily's Sprint 1](Dailys)
-
-
----
-
-### Retrospectiva
-* [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
-
-
----
-
-### Sprint Review
-* [Sprint Review 1](Sprint-Review-1)
-
+  * [Daily's Sprint 1](Dailys)
+  * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
+  * [Sprint Review 1](Sprint-Review-1)
 
 ---
 
