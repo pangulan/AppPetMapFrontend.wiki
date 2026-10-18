@@ -11,18 +11,6 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="HU001">HU001</a></td>
-      <td>Registro (Finalización del frontend)</td>
-      <td>8</td>
-      <td>Erika Quitiano</td>
-    </tr>
-    <tr>
-      <td><a href="HU002">HU002</a></td>
-      <td>Iniciar sesión (Finalización del frontend)</td>
-      <td>5</td>
-      <td>Erika Quitiano</td>
-    </tr>
-    <tr>
       <td><a href="HU003">HU003</a></td>
       <td>Editar perfil (Frontend pendiente)</td>
       <td>5</td>
@@ -47,15 +35,15 @@
       <td>Paula Angulo</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/pangulan/AppPetMapFrontend/wiki/HU010">HU010</a></td>
+      <td><a href="HU010">HU010</a></td>
       <td>Consultar publicaciones pendientes</td>
       <td>5</td>
       <td>Erika Quitiano</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/pangulan/AppPetMapFrontend/wiki/HU011">HU011</a></td>
+      <td><a href="HU011">HU011</a></td>
       <td>Aprobar publicación</td>
-      <td>Por definir</td>
+      <td>5</td>
       <td>Paula Angulo</td>
     </tr>
   </tbody>
