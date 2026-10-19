@@ -21,5 +21,5 @@
 
 | HU | Development | ¿Qué he hecho? | ¿Existe algún bloqueo? | ¿Qué voy a hacer? |
 |---|---|---|---|---|
-| [HU005](HU005) / [HU007](HU007) / [HU009](HU009) | Paula Angulo | Verifiqué que el backend de HU005 (reportar mascota perdida), HU007 (editar publicación) y HU009 (marcar como resuelta) estuviera integrado en `develop`. Resolví los conflictos de los Pull Requests pendientes, restauré el endpoint de HU009 que se había perdido en uno de los merges y probé las tres funcionalidades con Postman. | Conflictos de merge entre Pull Requests y errores de petición en Postman (cuerpo vacío y un id inexistente), ya resueltos. | Iniciar el desarrollo del frontend en Flutter, comenzando por HU005, y preparar el Sprint Review. |
+| [HU005](HU005) | Paula Angulo | Verifiqué que el backend de reportar mascota perdida estuviera integrado en `develop` y probé el endpoint `POST /api/publicaciones/perdida` con Postman, obteniendo `201 Created` con estado inicial PENDIENTE. | Sin bloqueos actuales. | Iniciar el frontend en Flutter de HU005: instalar y configurar el entorno y desarrollar la pantalla de reporte. |
 | [HUXXX](HUXXX) | Erika Quitiano | | | |
