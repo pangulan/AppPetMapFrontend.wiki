@@ -30,13 +30,13 @@
     </tr>
     <tr>
       <td><a href="HU005">HU005</a></td>
-      <td>Reportar mascota perdida (Pendiente de finalizar)</td>
+      <td>Reportar mascota perdida </td>
       <td>5</td>
       <td>Paula Angulo</td>
     </tr>
     <tr>
       <td><a href="HU007">HU007</a></td>
-      <td>Editar publicación (Pendiente de finalizar)</td>
+      <td>Editar publicación</td>
       <td>5</td>
       <td>Paula Angulo</td>
     </tr>
