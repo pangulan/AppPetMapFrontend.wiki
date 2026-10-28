@@ -1,7 +1,7 @@
 # Daily's Sprint 2
 
 
-### Daily 4. Fecha: 28/10/2026 - Hora: __:__ p. m.
+### Daily 4. Fecha: 26/10/2026 - Hora: 08:25 p. m.
 
 **Invitados:** -
 
