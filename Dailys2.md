@@ -1,6 +1,17 @@
 # Daily's Sprint 2
 
 
+### Daily 4. Fecha: 28/10/2026 - Hora: __:__ p. m.
+
+**Invitados:** -
+
+**Asistentes - (Developers) Erika Quitiano / Paula Angulo**
+
+| HU | Development | ¿Qué he hecho? | ¿Existe algún bloqueo? | ¿Qué voy a hacer? |
+|---|---|---|---|---|
+| [HU010](HU010) | Erika Quitiano | Se trabajó en el backend y en el frontend la historia de marcar una publicación como "cerrada". En el backend se implementó el endpoint que cambia el estado de una publicación de tipo ENCONTRADA a CERRADA, con las reglas de negocio de la historia: solo el publicador que la reportó puede cerrarla (error 403 en caso contrario) y solo aplica a publicaciones de tipo encontrada (error 409 si es de tipo perdida). En el frontend se agregó, en la pantalla "Mis publicaciones", la acción para marcar la publicación como cerrada con confirmación previa, conectada al endpoint, y la etiqueta "Cerrada" en el listado una vez cambia el estado. | No existen bloqueos. | Probar de punta a punta el flujo desde la app y con Postman (caso exitoso, autor distinto y tipo incorrecto), abrir los Pull Requests de backend y frontend hacia develop y continuar con las siguientes historias del backlog (HU003 - editar perfil y HU004 - distinción de roles). |
+| [HU011](HU011) | Paula Angulo |  |  |  |
+
 ### Daily 3. Fecha: 21/10/2026 - Hora: 8:45 p. m.
 
 **Invitados:** -
