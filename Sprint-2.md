@@ -12,19 +12,19 @@
   <tbody>
     <tr>
       <td><a href="HU001">HU001</a></td>
-      <td>Registro (Pendiente de finalizar)</td>
+      <td>Registro</td>
       <td>8</td>
       <td>Erika Quitiano</td>
     </tr>
     <tr>
       <td><a href="HU002">HU002</a></td>
-      <td>Iniciar sesión (Pendiente de finalizar)</td>
+      <td>Iniciar sesión </td>
       <td>5</td>
       <td>Erika Quitiano</td>
     </tr>
     <tr>
       <td><a href="HU003">HU003</a></td>
-      <td>Editar perfil (Pendiente de finalizar)</td>
+      <td>Editar perfil </td>
       <td>5</td>
       <td>Paula Angulo</td>
     </tr>
@@ -42,7 +42,7 @@
     </tr>
     <tr>
       <td><a href="HU009">HU009</a></td>
-      <td>Marcar mascota como encontrada (Pendiente de finalizar)</td>
+      <td>Marcar mascota como encontrada </td>
       <td>3</td>
       <td>Paula Angulo</td>
     </tr>
