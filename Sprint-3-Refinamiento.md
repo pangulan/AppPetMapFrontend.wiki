@@ -11,9 +11,9 @@ Sprint de afinamiento: se pulieron las HU de los sprints anteriores y se complet
   <tbody>
     <tr><td><a href="HU004">HU004</a></td><td>Gestión de roles</td><td>5</td><td>Erika Quitiano</td></tr>
     <tr><td><a href="HU012">HU012</a></td><td>Rechazar publicación</td><td>3</td><td>Erika Quitiano / Paula Angulo</td></tr>
-    <tr><td><a href="HU013">HU013</a></td><td>Retirar publicación</td><td>3</td><td>Erika Quitiano</td></tr>
+    <tr><td><a href="HU013">HU013</a></td><td>Retirar publicación</td><td>3</td><td>Paula Angulo</td></tr>
     <tr><td><a href="HU014">HU014</a></td><td>Visualizar publicaciones en mapa</td><td>8</td><td>Erika Quitiano</td></tr>
     <tr><td><a href="HU015">HU015</a></td><td>(DT) Filtrar publicaciones</td><td>5</td><td>Erika Quitiano</td></tr>
-    <tr><td><a href="HU003">HU003</a></td><td>(DT) Editar perfil</td><td>5</td><td>[quién la termine]</td></tr>
+    <tr><td><a href="HU003">HU003</a></td><td>(DT) Editar perfil</td><td>5</td><td>Paula Angulo</td></tr>
   </tbody>
 </table>
