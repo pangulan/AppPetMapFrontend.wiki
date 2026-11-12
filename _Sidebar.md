@@ -23,7 +23,7 @@
   * [Sprint Review 2](Sprint-Review-2)
 
 
-* [Backlog Sprint 3 Refinamiento ](Sprint-3 Refinamiento)
+* [Backlog Sprint 3 Refinamiento](Sprint-3-Refinamiento)
   * [Daily's Sprint 3](Dailys3)
   * [Retrospectiva Sprint 3](Retrospectiva-Sprint-3)
   * [Sprint Review 3](Sprint-Review-3)
