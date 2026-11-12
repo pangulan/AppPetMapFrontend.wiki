@@ -1,6 +1,6 @@
 # Sprint Backlog 3 - Refinamiento
 
-Sprint de afinamiento: se pulieron las HU de los sprints anteriores y se completaron las que quedaron pendientes, según lo indicado por el profesor el 9/11. Las HU016, HU017, HU018 y HU019 no se alcanzaron y permanecen en el Backlog.
+Sprint de afinamiento: se pulieron las HU de los sprints anteriores y se completaron las que quedaron pendientes, según lo indicado por el profesor. Las HU016, HU017, HU018 y HU019 no se alcanzaron y permanecen en el Backlog.
 
 <table>
   <thead>
