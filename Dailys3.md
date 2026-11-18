@@ -1,6 +1,6 @@
 # Daily's Sprint 3
 
-> Sprint de afinamiento. Los Dailys se registraron a partir del avance real de cada fecha.
+> Sprint de afinamiento. 
 
 ### Daily 4. Fecha: 11/11/2026 - Hora: 08:30 p. m.
 
