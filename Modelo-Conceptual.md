@@ -5,7 +5,7 @@ El modelo conceptual representa las entidades principales de PetMap, sus atribut
 
 ## Diagrama
 
-<img width="6627" height="1142" alt="modelo conceptual-2026-11-12-203901" src="https://github.com/user-attachments/assets/731be296-0027-45dc-8e71-bb3bdf007798" />
+<img width="6627" height="770" alt="DiseñoUMLArq-2026-11-12-203914" src="https://github.com/user-attachments/assets/65262978-bd05-47ef-ae88-a83e3e1ae048" />
 
 
 
